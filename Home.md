@@ -2,7 +2,7 @@
 <p>
   <a href='https://travis-ci.org/syssam/go-validator/builds'><img src='https://travis-ci.org/syssam/go-validator.svg?branch=master' alt='Travis Status' /></a>
   <a href="https://goreportcard.com/report/github.com/syssam/go-validator" rel="nofollow"><img src="https://goreportcard.com/badge/github.com/syssam/go-validator" alt="Go Report Card" data-canonical-src="https://goreportcard.com/badge/github.com/syssam/go-validator" style="max-width:100%;"></a>
-  <a href="https://godoc.org/github.com/syssam/go-validator" rel="nofollow"><img src="https://godoc.org/github.com/syssam/go-validator?status.svg" alt="GoDoc" data-canonical-src="https://godoc.org/github.com/syssam/go-validator?status.svg" style="max-width:100%;"></a>
+<a href="https://godoc.org/github.com/syssam/go-validator" rel="nofollow"><img src="https://camo.githubusercontent.com/32dfd50d0a1a61e80d70ee0b7d44ae7d72258409/68747470733a2f2f676f646f632e6f72672f6769746875622e636f6d2f73797373616d2f676f2d76616c696461746f723f7374617475732e737667" alt="GoDoc" data-canonical-src="https://godoc.org/github.com/syssam/go-validator?status.svg" style="max-width:100%;"></a>
 </p>
 <p>A package of validators and sanitizers for strings, structs and collections.</p>
 <p>features:</p>
